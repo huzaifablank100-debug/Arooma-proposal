@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Romantic Proposal</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    .card {
+      background: rgba(0,0,0,0.3);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 500px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.1em;
+      line-height: 1.7;
+    }
+    .heart {
+      font-size: 2.5em;
+      animation: beat 1.2s infinite;
+    }
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+    input {
+      margin-top: 15px;
+      padding: 10px;
+      border-radius: 10px;
+      border: none;
+      width: 80%;
+      font-size: 1em;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #ff4d6d;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ff1e56;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="heart">❤️</div>
+    <h1 id="name">Arooma, tumhare liye</h1>
+    <p id="message">
+      Jab se tum meri zindagi mein aayi ho, har cheez khoobsurat lagne lagi hai.
+      Tumhari muskurahat meri kamzori ban chuki hai aur tumhari baatein meri aadat.
+      Main apni har khushi tumhare saath share karna chahta hoon.
+      Kya tum meri zindagi ka hissa banogi?
+    </p>
+
+    
+    <button onclick="setName()">Naam Set Karo</button>
+  </div>
+
+  <script>
+    function setName() {
+      const name = document.getElementById('nameInput').value;
+      if(name.trim() !== '') {
+        document.getElementById('name').innerText = name + ", tumhare liye";
+      }
+    }
+  </script>
+</body>
+</html>
